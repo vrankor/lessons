@@ -131,6 +131,8 @@
 
 **50.** [Введение в Stream API и функции высшего порядка](https://github.com/KFalcon2022/lessons/blob/master/lessons/functional-programming/050/Stream%20API%20introduction.%20Higher-Order%20Functions.md)
 
+- Монады
+
 **51.** [_Spliterator_](https://github.com/KFalcon2022/lessons/blob/master/lessons/collections-framework/051/Iterable%2C%20Iterator%20and%20Spliterator.md)
 
 **52.** [Stream API. Способы создания Stream'а](https://github.com/KFalcon2022/lessons/blob/master/lessons/functional-programming/052/Stream%20API.%20Ways%20to%20Create%20a%20Stream.md)
@@ -267,6 +269,8 @@
 
 **116.** [Maven. Структура проекта. POM](https://github.com/KFalcon2022/lessons/blob/master/lessons/libraries-and-build-systems/116/Maven.%20Project%20Structure.%20POM.md)
 
+- Знакомство с XML
+
 **117.** [Maven. Жизненный цикл. Плагины](https://github.com/KFalcon2022/lessons/blob/master/lessons/libraries-and-build-systems/117/Maven.%20Lifecycle.%20Plugins.md)
 
 **118.** [Maven. Понятие артефакта. Работа с зависимостями](https://github.com/KFalcon2022/lessons/blob/master/lessons/libraries-and-build-systems/118/Maven.%20Artifact.%20Dependencies.md)
@@ -291,11 +295,17 @@
 
 **124.** [Концепция юнит-тестирования](https://github.com/KFalcon2022/lessons/blob/master/lessons/testing/124/Unit-testing%20concept.md)
 
+- Виды тестирования
+
 **125.** [_JUnit_](https://github.com/KFalcon2022/lessons/blob/master/lessons/testing/125/JUnit.md)
+
+- Оформления кода в тестах
 
 **126.** [Mock’и. _Mockito_](https://github.com/KFalcon2022/lessons/blob/master/lessons/testing/126/Mock%20object.%20Mockito.md)
 
 **127.** [Mockito. Дополнительные функции](https://github.com/KFalcon2022/lessons/blob/master/lessons/testing/127/Mockito.%20Additional%20features.md)
+
+- JUnit Extensions
 
 Дополнительно (видео): 
 
@@ -329,11 +339,15 @@
 
 **137.** [HTTP. Методы HTTP](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/137/HTTP%20methods.md)
 
+- Безопасность и идемпотентность HTTP-методов
+
 **138.** [HTTP. Cookies и понятие сессии](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/138/Cookies.%20Session.md)
 
 **139.** [HTTP-клиенты. Практика отправки запросов](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/139/HTTP%20clients.md)
 
 **140.** [Серверы. Виды серверов](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/140/Servers.md)
+
+- IP и DNS
 
 **141.** [Tomcat. Установка. Альтернативы](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/141/Tomcat.%20Installation%20and%20alternatives.md)
 
@@ -345,7 +359,11 @@
 
 **147.** [Servlet API. ServletConfig. ServletContext. Слушатели событий](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/147/Servlet%20API.%20ServletConfig.%20ServletContext.%20Listeners.md)
 
+- Паттерн Наблюдатель (Observer)
+
 **148.** [Servlet API. Фильтры и цепочка фильтров. Модификация запроса и ответа](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/148/Servlet%20API.%20Filter.%20Filter%20chain.%20Request%20and%20response%20modification.md)
+
+- Паттерн Цепочка обязанностей (Chain of responsibility)
 
 **149.** [Виды аутентификации](https://github.com/KFalcon2022/lessons/blob/master/lessons/web-and-java-ee/149/Authentification%20Types.md)
 
@@ -387,9 +405,14 @@
 
 **164.** [Кэш первого уровня или Persistence Context](https://github.com/KFalcon2022/lessons/blob/master/lessons/orm-and-jpa/164/Persistence%20Context.md)
 
+- Кэширование
+
 **165.** [JPA и Hibernate. Кэш второго уровня. Кэш запросов](https://github.com/KFalcon2022/lessons/blob/master/lessons/orm-and-jpa/165/Hibernate%20second%20level%20cache.%20Query%20cache.md)
 
 **166.** [Наследование в JPA](https://github.com/KFalcon2022/lessons/blob/master/lessons/orm-and-jpa/166/JPA%20inheritance.md)
+
+- `@Embeddable` и `@Embedded`
+- `@SecondaryTable`
 
 **167.** [Entity Graph](https://github.com/KFalcon2022/lessons/blob/master/lessons/orm-and-jpa/167/Entity%20Graph.md)
 
@@ -409,7 +432,11 @@
 
 **180.** [Java-конфигурация. Тонкая настройка](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/180/Java%20config.%20Fine-tuning.md)
 
+- Spring Profiles
+
 **181.** [Работа с аннотациями в Spring](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/181/Annotation%20handling.md)
+
+- Spring Expression Language (SpEL)
 
 **182.** [Планировщик задач и асинхронное выполнение операций](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/182/Scheduled%20and%20async%20operations.md)
 
@@ -437,6 +464,8 @@
 
 **193.** [Spring MVC. Знакомство с DispatcherServlet](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/193/Spring%20MVC.%20DispatcherServlet.md)
 
+- Перехватчики запроса. `HandlerInterceptor`
+
 **194.** [Spring MVC. HttpEntity и ResponseEntity](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/194/Spring%20MVC.%20HttpEntity%20and%20ResponseEntity.md)
 
 **195.** [Spring MVC. Работа с сервлетными фильтрами](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/195/Spring%20MVC.%20Servlet%20Filters.md)
@@ -447,7 +476,11 @@
 
 **199.** [Spring MVC. Обработка ошибок](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/199/Spring%20MVC.%20Exception%20handling.md)
 
+- Клиентские и серверные ошибки. Выбор кода ответа
+
 **200.** [Spring MVC. Тонкая настройка](https://github.com/KFalcon2022/lessons/blob/master/lessons/spring-framework/200/Spring%20MVC.%20Fine-tuning.md)
+
+- CORS
 
 ### Spring JDBC
 
@@ -501,6 +534,8 @@ _Будет дополнено_
 **169.** [Reflection API. Концепция и примеры использования](https://github.com/KFalcon2022/lessons/blob/master/lessons/out-of-classification/169/Reflection%20API.%20Theory.md)
 
 **170.** [Reflection API. Практика применения](https://github.com/KFalcon2022/lessons/blob/master/lessons/out-of-classification/170/Reflection%20API.%20Practice.md)
+
+- Dynamic Proxy
 
 **171.** [Аннотации](https://github.com/KFalcon2022/lessons/blob/master/lessons/out-of-classification/171/Annotations.md)
 
