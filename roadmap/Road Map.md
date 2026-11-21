@@ -487,33 +487,95 @@
 - Отправка запросов. JdbcTemplate и NamedParameterJdbcTemplate
 - Маппинг данных
 - Работа с транзакциями. TransactionTemplate и TransactionManager.
+- Декларативная работа с транзакциями. `@Transactional`. Распространение транзакций (propagation) и уровни изоляции
+  - @EnableAspectJAutoProxy и @Transactional
+- `@Transactional`. Правила отката, read-only транзакции. Типичные ошибки (self-invocation и др.)
+- Spring Events и транзакции
 
 ### Spring Data JPA
 
-- Введение. Конфигурация Spring Data JPA
+- Введение. Spring Data и Spring Data Commons. Конфигурация Spring Data JPA
 - Репозитории в Spring Data. Первое знакомство
+- Репозитории в Spring Data. Derived queries: запросы по имени метода
 - Репозитории в Spring Data. Иерархия
+- Репозитории в Spring Data. `@Query`: JPQL и нативные запросы. `@Modifying`
+- Пагинация и сортировка. `Pageable`, `Sort`, `Page` и `Slice`
+- Пагинация и сортировка. Взаимодействие со Spring MVC. `@PageableDefault`. Сериализация `Page`
+- Проекции. Интерфейсные, DTO и динамические проекции
+- Динамические запросы. Criteria API в Spring Data JPA
+- Spring Data и Entity Graph. Борьба с N+1
 - Репозитории в Spring Data. Возможности кастомизации
-- JPA Entity и Spring Data
-- Декларативная работа с транзакциями. @Transactional
-- Что дальше?
+- JPA Entity и Spring Data. Работа `save()`, новые и существующие сущности. `Persistable`
+- Аудит сущностей. `@CreatedDate`, `@LastModifiedDate`, `AuditorAware`
+- Блокировки. Оптимистичная (`@Version`) и пессимистичная (`@Lock`)
+- Spring Data JDBC. Обзор. Сравнение со Spring Data JPA
 
 ### Spring Boot
 
 - Что такое Spring Boot?
-- Работа со стартерами
+- Работа со стартерами. Управление версиями зависимостей в Maven и Gradle 
+- `SpringApplication`. Запуск и жизненный цикл приложения. `CommandLineRunner` и `ApplicationRunner`
+- Внешняя конфигурация. `application.properties` и `application.yml`
+- Типобезопасная конфигурация. `@ConfigurationProperties`
 - Автоконфигурация в Spring Boot
-- Автоконфигурация. @ConfigurationProperties
-- Автоконфигурация. Аннотации @ConditionalOn*
-- Сборка и запуск Spring Boot приложения
+- Автоконфигурация. Аннотации `@ConditionalOn*`
+- Логирование в Spring Boot
+- Spring Boot и Spring MVC. Встроенный сервер. Автоконфигурация MVC. Фильтры через `FilterRegistrationBean`
+- Spring Boot и Spring MVC. Обработка ошибок, настройка Jackson, статические ресурсы
+- Spring Boot и работа с БД. Автоконфигурация `DataSource` и HikariCP. Интеграция с Flyway
+- Spring Boot и Spring Data JPA. Настройка Hibernate. Open Session in View
+- Spring Boot Actuator. Health checks и метрики
+- Сборка и запуск Spring Boot приложения. Executable jar. Graceful shutdown
 
 ### Spring Security
 
-_Будет дополнено_
+- Spring Security. Введение. Аутентификация и авторизация
+- Подключение Spring Security. Архитектура: `DelegatingFilterProxy`, `FilterChainProxy`, `SecurityFilterChain`
+  - Автоконфигурация в Spring Boot
+- Конфигурация `SecurityFilterChain`. `HttpSecurity`
+- Аутентификация. `AuthenticationManager`, `AuthenticationProvider`. `SecurityContext`
+- `UserDetails` и `UserDetailsService`. Хранение пользователей в БД
+- Хранение паролей. `PasswordEncoder`
+- Form login и HTTP Basic. Сессии. Logout
+- Авторизация запросов. Роли и authorities
+- Method security. `@PreAuthorize` и `@PostAuthorize`
+- Обработка ошибок безопасности. `AuthenticationEntryPoint` и `AccessDeniedHandler`
+- CSRF. CORS в Spring Security
+- Stateless-аутентификация. JWT
+- Что дальше? OAuth 2.0 и OpenID Connect. Приложение как OAuth 2.0 Resource Server
 
 ### Тестирование Spring приложений
 
-_Будет дополнено_
+- Тестирование Spring приложений. Введение. Spring TestContext Framework
+- Контекстные тесты. `@SpringJUnitConfig`, `@ContextConfiguration`
+- Контекст в тестах. Кэширование контекста, `@DirtiesContext`. Профили и свойства: `@ActiveProfiles`,
+  `@TestPropertySource`
+- Подмена бинов в тестах. `@MockitoBean` и `@MockitoSpyBean`
+- Транзакционное тестирование. Автоматический откат, `@Rollback` и `@Commit`. Подготовка данных: `@Sql`
+- Тестирование Spring MVC. Знакомство с MockMvc
+- Тестирование Spring MVC. Проверка запросов и ответов, валидации и обработки ошибок
+- Тестирование в Spring Boot. `@SpringBootTest`
+- Тестирование в Spring Boot. Test slices: `@WebMvcTest`, `@DataJpaTest`, `@JsonTest` и др.
+- Тестирование Spring Security. `@WithMockUser`. Тестирование защищенных эндпоинтов
+
+## Контейнеризация. Docker и Kubernetes
+
+- Виртуализация и контейнеризация. От ОС к виртуальным машинам и контейнерам
+- Установка Docker. Базовые команды: запуск, просмотр, остановка и удаление контейнеров
+- Docker. Основные понятия: Docker Engine, образ, контейнер, реестр
+- Работа с образами. Docker Hub. Очистка среды
+- Network. Проброс портов. Доступ к контейнеру извне
+- Знакомство с Dockerfile. Базовые инструкции
+- Dockerfile. Упаковка Spring Boot приложения
+- Dockerfile. Слои и кэширование. Multi-stage build
+- Volumes. Bind mounts и именованные тома. Хранение данных вне контейнера
+- Network. Сети в Docker. Коммуникация между контейнерами
+- Docker Compose. Для чего нужен. Базовые правила конфигурации
+- Docker Compose. Зависимости между сервисами, переменные окружения. Ограничения
+- Network. Сети в Docker Compose. Изоляция сервисов
+- Testcontainers. Интеграционные тесты с использованием Docker
+- Kubernetes. Обзор. Отличия от Docker Compose
+- Kubernetes. Основные сущности: Pod, Deployment, Service, ConfigMap и Secret
 
 ## Темы вне основной классификации
 
@@ -542,9 +604,6 @@ _Будет дополнено_
 **178.** [Lombok](https://github.com/KFalcon2022/lessons/blob/master/lessons/out-of-classification/178/Lombok.md)
 
 **192.** [Знакомство с REST API](https://github.com/KFalcon2022/lessons/blob/master/lessons/out-of-classification/192/REST%20API.md)
-
-- Docker
-- Docker Compose и k8s
 
 ## Pet Projects
 
